@@ -1,0 +1,217 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "IkyInsight" [ref=e7] [cursor=pointer]:
+            - /url: /en
+            - img [ref=e8]
+            - generic [ref=e11]: IkyInsight
+          - navigation "Main navigation" [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /en
+            - link "AI Analyst" [ref=e14] [cursor=pointer]:
+              - /url: /en/ai-analyst
+            - link "Financial Tools" [ref=e15] [cursor=pointer]:
+              - /url: /en/tools
+            - link "Market Scanner" [ref=e16] [cursor=pointer]:
+              - /url: /en/market-scanner
+            - link "Articles" [ref=e17] [cursor=pointer]:
+              - /url: /en/articles
+            - link "Directory" [ref=e18] [cursor=pointer]:
+              - /url: /en/directory
+        - generic [ref=e19]:
+          - button "Switch to Indonesian" [ref=e20]:
+            - img
+            - generic [ref=e21]: ID
+          - button "Toggle Theme" [ref=e22]:
+            - img
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - navigation "Breadcrumb" [ref=e25]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - link "Home" [ref=e28] [cursor=pointer]:
+                - /url: /en
+                - img [ref=e29]
+                - generic [ref=e32]: Home
+            - listitem [ref=e33]:
+              - img [ref=e34]
+              - link "Financial Tools" [ref=e36] [cursor=pointer]:
+                - /url: /en/tools
+            - listitem [ref=e37]:
+              - img [ref=e38]
+              - generic [ref=e40]: Compound Interest Calculator
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - img [ref=e44]
+              - text: Compound Interest Calculator
+            - paragraph [ref=e46]: Calculate your long-term investment growth with compound interest
+          - generic [ref=e47]:
+            - generic [ref=e48]:
+              - generic [ref=e49]:
+                - generic [ref=e50]: Initial Investment ($)
+                - textbox "Initial Investment ($)" [ref=e51]:
+                  - /placeholder: $10,000
+                  - text: $10,000
+              - generic [ref=e52]:
+                - generic [ref=e53]: Monthly Contribution ($)
+                - textbox "Monthly Contribution ($)" [ref=e54]:
+                  - /placeholder: $1,000
+                  - text: $500
+              - generic [ref=e55]:
+                - generic [ref=e56]: Annual Interest Rate (%)
+                - spinbutton "Annual Interest Rate (%)" [ref=e57]: "8"
+              - generic [ref=e58]:
+                - generic [ref=e59]: Time Period (Years)
+                - spinbutton "Time Period (Years)" [ref=e60]: "10"
+              - generic [ref=e61]:
+                - generic [ref=e62]: Compounding Frequency
+                - combobox [ref=e63]:
+                  - generic: Monthly
+                  - img
+            - generic [ref=e64]:
+              - button "Calculate" [active] [ref=e65]:
+                - img
+                - text: Calculate
+              - button "Reset" [ref=e66]:
+                - img
+                - text: Reset
+            - generic [ref=e67]:
+              - generic [ref=e68]:
+                - heading "Investment Result" [level=3] [ref=e69]
+                - generic [ref=e70]:
+                  - generic [ref=e71]:
+                    - paragraph [ref=e72]: Total Final Value
+                    - paragraph [ref=e73]: $113,669.42
+                  - generic [ref=e74]:
+                    - paragraph [ref=e75]: Total Interest Earned
+                    - paragraph [ref=e76]: $43,669.42
+              - generic [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e80]:
+                  - paragraph [ref=e81]: Asset Recommendation
+                  - paragraph [ref=e82]: Moderate return. Suitable for mutual funds or bonds.
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - img [ref=e86]
+              - heading "What Is Compound Interest?" [level=2] [ref=e88]
+            - generic [ref=e89]:
+              - paragraph [ref=e92]: "Compound interest is one of the most powerful concepts in personal finance. Unlike simple interest, which is calculated only on the initial principal, compound interest earns interest on both the principal and the accumulated interest from previous periods. This means your money grows exponentially over time, often described as making your money work for you. Albert Einstein reportedly called compound interest the eighth wonder of the world, and for good reason: even modest regular investments can grow into substantial wealth given enough time. Understanding compound interest is essential for anyone planning long-term investments, retirement savings, or evaluating loan costs."
+              - generic [ref=e93]:
+                - generic [ref=e95]: How Compound Interest Works
+                - paragraph [ref=e97]: "The compound interest formula is A = P(1 + r/n)^(nt), where P is the principal amount, r is the annual interest rate (as a decimal), n is the number of times interest compounds per year, and t is the time in years. When you add regular monthly contributions, the future value of those contributions is calculated separately using the annuity formula: FV = PMT × [((1 + r/n)^(nt) - 1) / (r/n)]. The total result combines both your initial investment growth and the accumulated contributions. More frequent compounding (monthly vs. annually) yields slightly higher returns because interest starts earning interest sooner."
+              - generic [ref=e98]:
+                - generic [ref=e100]: How to Use This Calculator
+                - paragraph [ref=e102]: Enter your initial investment amount, the expected annual interest rate, and how many years you plan to invest. Choose how often interest compounds (monthly, quarterly, or annually). Optionally, add a monthly contribution amount to see how regular savings accelerate your growth. Click Calculate to see your total final value, total interest earned, and a breakdown of how your wealth builds over time. Experiment with different rates and time periods to see how small changes can dramatically impact your long-term results.
+              - generic [ref=e103]:
+                - generic [ref=e105]:
+                  - img [ref=e106]
+                  - generic [ref=e108]: Real-World Example
+                - paragraph [ref=e110]: Suppose you invest $10,000 at a 7% annual return compounded monthly, and contribute $500 per month for 20 years. Your initial $10,000 grows to approximately $40,387, while your monthly contributions of $120,000 total grow to approximately $260,464 thanks to compounding. Your total portfolio reaches around $300,851 — meaning you earned over $170,851 in interest alone. This demonstrates why starting early and investing consistently is far more impactful than trying to time the market or investing a large lump sum later.
+              - generic [ref=e111]:
+                - generic [ref=e113]: Tips for Maximizing Compound Interest
+                - paragraph [ref=e115]: Start investing as early as possible — time is your greatest ally with compound interest. Even small amounts invested in your 20s can outperform larger amounts invested in your 40s. Choose investments that compound frequently (monthly or daily). Reinvest all dividends and interest rather than withdrawing them. Stay consistent with monthly contributions, even during market downturns. Avoid high-fee funds that erode your returns over time. Consider tax-advantaged accounts like IRAs or 401(k)s to shelter your compounding gains from taxation.
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - img [ref=e118]
+              - heading "Frequently Asked Questions" [level=2] [ref=e121]
+            - generic [ref=e122]:
+              - heading "What is the difference between simple and compound interest?" [level=3] [ref=e124]:
+                - button "What is the difference between simple and compound interest?" [ref=e125]:
+                  - text: What is the difference between simple and compound interest?
+                  - img
+              - heading "How often should interest compound for the best returns?" [level=3] [ref=e127]:
+                - button "How often should interest compound for the best returns?" [ref=e128]:
+                  - text: How often should interest compound for the best returns?
+                  - img
+              - heading "Is 7% a realistic annual return?" [level=3] [ref=e130]:
+                - button "Is 7% a realistic annual return?" [ref=e131]:
+                  - text: Is 7% a realistic annual return?
+                  - img
+              - heading "Why is starting early so important?" [level=3] [ref=e133]:
+                - button "Why is starting early so important?" [ref=e134]:
+                  - text: Why is starting early so important?
+                  - img
+          - generic [ref=e135]:
+            - heading "Related Tools" [level=2] [ref=e136]
+            - generic [ref=e137]:
+              - link "Savings Goal Calculator" [ref=e138] [cursor=pointer]:
+                - /url: /en/tools/savings-goal
+                - generic [ref=e139]: Savings Goal Calculator
+                - img [ref=e140]
+              - link "Crypto Profit Calculator" [ref=e142] [cursor=pointer]:
+                - /url: /en/tools/crypto-profit
+                - generic [ref=e143]: Crypto Profit Calculator
+                - img [ref=e144]
+              - link "Dividend Discount Model" [ref=e146] [cursor=pointer]:
+                - /url: /en/tools/dividend-discount
+                - generic [ref=e147]: Dividend Discount Model
+                - img [ref=e148]
+    - contentinfo [ref=e150]:
+      - generic [ref=e151]:
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - link "IkyInsight" [ref=e154] [cursor=pointer]:
+              - /url: /en
+              - img [ref=e155]
+              - generic [ref=e158]: IkyInsight
+            - paragraph [ref=e159]: Smart financial platform with AI-powered analysis and real-time market data.
+          - generic [ref=e160]:
+            - heading "Navigation" [level=3] [ref=e161]
+            - list [ref=e162]:
+              - listitem [ref=e163]:
+                - link "Home" [ref=e164] [cursor=pointer]:
+                  - /url: /en
+              - listitem [ref=e165]:
+                - link "AI Analyst" [ref=e166] [cursor=pointer]:
+                  - /url: /en/ai-analyst
+              - listitem [ref=e167]:
+                - link "Financial Tools" [ref=e168] [cursor=pointer]:
+                  - /url: /en/tools
+              - listitem [ref=e169]:
+                - link "Market Scanner" [ref=e170] [cursor=pointer]:
+                  - /url: /en/market-scanner
+              - listitem [ref=e171]:
+                - link "Articles" [ref=e172] [cursor=pointer]:
+                  - /url: /en/articles
+              - listitem [ref=e173]:
+                - link "Directory" [ref=e174] [cursor=pointer]:
+                  - /url: /en/directory
+          - generic [ref=e175]:
+            - heading "Legal" [level=3] [ref=e176]
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "Privacy Policy" [ref=e179] [cursor=pointer]:
+                  - /url: /en/privacy-policy
+              - listitem [ref=e180]:
+                - link "Disclaimer" [ref=e181] [cursor=pointer]:
+                  - /url: /en/disclaimer
+              - listitem [ref=e182]:
+                - link "About Us" [ref=e183] [cursor=pointer]:
+                  - /url: /en/about
+              - listitem [ref=e184]:
+                - link "Contact" [ref=e185] [cursor=pointer]:
+                  - /url: /en/contact
+          - generic [ref=e186]:
+            - heading "Follow Us" [level=3] [ref=e187]
+            - list [ref=e188]:
+              - listitem [ref=e189]:
+                - link "TikTok" [ref=e190] [cursor=pointer]:
+                  - /url: https://tiktok.com/@IkyInsight
+              - listitem [ref=e191]:
+                - link "YouTube" [ref=e192] [cursor=pointer]:
+                  - /url: https://youtube.com/@IkyInsight
+              - listitem [ref=e193]:
+                - link "Instagram" [ref=e194] [cursor=pointer]:
+                  - /url: https://instagram.com/IkyInsight
+        - paragraph [ref=e196]: © 2026 IkyInsight Finance Hub. All rights reserved.
+  - alert [ref=e197]
+```

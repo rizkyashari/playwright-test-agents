@@ -1,0 +1,714 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "IkyInsight" [ref=e7] [cursor=pointer]:
+            - /url: /en
+            - img [ref=e8]
+            - generic [ref=e11]: IkyInsight
+          - navigation "Main navigation" [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /en
+            - link "AI Analyst" [ref=e14] [cursor=pointer]:
+              - /url: /en/ai-analyst
+            - link "Financial Tools" [ref=e15] [cursor=pointer]:
+              - /url: /en/tools
+            - link "Market Scanner" [ref=e16] [cursor=pointer]:
+              - /url: /en/market-scanner
+            - link "Articles" [ref=e17] [cursor=pointer]:
+              - /url: /en/articles
+            - link "Directory" [ref=e18] [cursor=pointer]:
+              - /url: /en/directory
+        - generic [ref=e19]:
+          - button "Switch to Indonesian" [ref=e20]:
+            - img
+            - generic [ref=e21]: ID
+          - button "Toggle Theme" [ref=e22]:
+            - img
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - navigation "Breadcrumb" [ref=e25]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - link "Home" [ref=e28] [cursor=pointer]:
+                - /url: /en
+                - img [ref=e29]
+                - generic [ref=e32]: Home
+            - listitem [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: AI Analyst
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - img [ref=e39]
+            - generic [ref=e42]: Powered by Google Gemini AI
+          - heading "AI Market Analyst" [level=1] [ref=e43]
+          - paragraph [ref=e44]: Get AI-powered market sentiment analysis from the latest financial news
+          - generic [ref=e45]:
+            - img [ref=e46]
+            - generic [ref=e50]: CoinGecko
+            - generic [ref=e51]: Fear & Greed Index
+            - generic [ref=e52]: TradingView
+            - generic [ref=e53]: Google Gemini AI
+        - iframe [ref=e57]:
+          - generic [ref=f5e3]:
+            - generic [ref=f5e6]:
+              - generic [ref=f5e7]:
+                - link "BTC/USDT 69,401.65 −790.21 (−1.13%)" [ref=f5e8] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-BTCUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e10]:
+                    - generic [ref=f5e14]:
+                      - generic [ref=f5e15]: BTC/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e17]: 69,401.65
+                    - generic [ref=f5e18]:
+                      - generic [ref=f5e19]: −790.21
+                      - generic [ref=f5e20]: (−1.13%)
+                - link "ETH/USDT 2,025.13 −26.84 (−1.31%)" [ref=f5e21] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-ETHUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e23]:
+                    - generic [ref=f5e27]:
+                      - generic [ref=f5e28]: ETH/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e30]: 2,025.13
+                    - generic [ref=f5e31]:
+                      - generic [ref=f5e32]: −26.84
+                      - generic [ref=f5e33]: (−1.31%)
+                - link "SOL/USDT 85.23 −1.35 (−1.56%)" [ref=f5e34] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-SOLUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e36]:
+                    - generic [ref=f5e40]:
+                      - generic [ref=f5e41]: SOL/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e43]: "85.23"
+                    - generic [ref=f5e44]:
+                      - generic [ref=f5e45]: −1.35
+                      - generic [ref=f5e46]: (−1.56%)
+                - link "BNB/USDT 643.82 −7.64 (−1.17%)" [ref=f5e47] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-BNBUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e49]:
+                    - generic [ref=f5e53]:
+                      - generic [ref=f5e54]: BNB/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e56]: "643.82"
+                    - generic [ref=f5e57]:
+                      - generic [ref=f5e58]: −7.64
+                      - generic [ref=f5e59]: (−1.17%)
+                - link "Gold 5,145.17 −30.81 (−0.60%)" [ref=f5e60] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/FOREXCOM-XAUUSD/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e62]:
+                    - generic [ref=f5e65]:
+                      - generic [ref=f5e66]: Gold
+                      - generic "Market open"
+                    - generic [ref=f5e68]: 5,145.17
+                    - generic [ref=f5e69]:
+                      - generic [ref=f5e70]: −30.81
+                      - generic [ref=f5e71]: (−0.60%)
+                - link "IHSG 7,389.3990 E −51.5140 (−0.69%)" [ref=f5e72] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/IDX-COMPOSITE/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e74]:
+                    - generic [ref=f5e77]:
+                      - generic [ref=f5e78]: IHSG
+                      - generic "Market open"
+                    - generic [ref=f5e79]:
+                      - generic [ref=f5e80]: 7,389.3990
+                      - generic "End of Day" [ref=f5e81]: E
+                    - generic [ref=f5e82]:
+                      - generic [ref=f5e83]: −51.5140
+                      - generic [ref=f5e84]: (−0.69%)
+              - generic [ref=f5e85]:
+                - link "BTC/USDT 69,401.65 −790.21 (−1.13%)" [ref=f5e86] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-BTCUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e88]:
+                    - generic [ref=f5e92]:
+                      - generic [ref=f5e93]: BTC/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e95]: 69,401.65
+                    - generic [ref=f5e96]:
+                      - generic [ref=f5e97]: −790.21
+                      - generic [ref=f5e98]: (−1.13%)
+                - link "ETH/USDT 2,025.13 −26.84 (−1.31%)" [ref=f5e99] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-ETHUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e101]:
+                    - generic [ref=f5e105]:
+                      - generic [ref=f5e106]: ETH/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e108]: 2,025.13
+                    - generic [ref=f5e109]:
+                      - generic [ref=f5e110]: −26.84
+                      - generic [ref=f5e111]: (−1.31%)
+                - link "SOL/USDT 85.23 −1.35 (−1.56%)" [ref=f5e112] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-SOLUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e114]:
+                    - generic [ref=f5e118]:
+                      - generic [ref=f5e119]: SOL/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e121]: "85.23"
+                    - generic [ref=f5e122]:
+                      - generic [ref=f5e123]: −1.35
+                      - generic [ref=f5e124]: (−1.56%)
+                - link "BNB/USDT 643.82 −7.64 (−1.17%)" [ref=f5e125] [cursor=pointer]:
+                  - /url: https://www.tradingview.com/symbols/BINANCE-BNBUSDT/?utm_campaign=ticker-tape&utm_medium=widget&utm_source=ikyinsight.com
+                  - generic [ref=f5e127]:
+                    - generic [ref=f5e131]:
+                      - generic [ref=f5e132]: BNB/USDT
+                      - generic "Market open"
+                    - generic [ref=f5e134]: "643.82"
+                    - generic [ref=f5e135]:
+                      - generic [ref=f5e136]: −7.64
+                      - generic [ref=f5e137]: (−1.17%)
+            - generic [ref=f5e138]:
+              - link "Visit TradingView — financial charting platform and trading community":
+                - /url: https://www.tradingview.com?utm_campaign=ticker-tape-logo&utm_medium=widget&utm_source=ikyinsight.com
+              - img [ref=f5e140]
+              - img [ref=f5e143]
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e62]:
+                - generic [ref=e63]: Enter a financial topic or news
+                - textbox "Enter a financial topic or news" [active] [ref=e64]:
+                  - /placeholder: "Example: Analyze NVIDIA stock prospects, or Hyperliquid (HYPE) crypto trends, or gold price outlook, or any ticker you want..."
+                - generic [ref=e65]:
+                  - generic [ref=e66]: 0/2000
+                  - button "Analyze Sentiment" [disabled]:
+                    - img
+                    - text: Analyze Sentiment
+              - paragraph [ref=e67]: This analysis is generated by AI and does not constitute financial advice. Always conduct your own research before making investment decisions.
+              - paragraph [ref=e68]: Powered by Google Gemini AI
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - generic [ref=e71]:
+                  - img [ref=e72]
+                  - text: Bitcoin / USDT
+                - paragraph [ref=e74]: Data by TradingView
+              - iframe [ref=e79]:
+                - generic [ref=f2e2]:
+                  - toolbar [ref=f2e6]:
+                    - generic [ref=f2e10]:
+                      - generic [ref=f2e11]:
+                        - button "Symbol Search" [ref=f2e12]:
+                          - img [ref=f2e13]:
+                            - img [ref=f2e14]
+                          - generic [ref=f2e16]: BTCUSDT
+                        - button "Compare or Add Symbol" [ref=f2e17]:
+                          - img [ref=f2e18]:
+                            - img [ref=f2e19]
+                      - generic [ref=f2e25]:
+                        - radiogroup [ref=f2e26]:
+                          - radio "1 minute" [ref=f2e27]:
+                            - generic [ref=f2e29]: 1m
+                          - radio "30 minutes" [ref=f2e30]:
+                            - generic [ref=f2e32]: 30m
+                          - radio "1 hour" [checked] [ref=f2e33]:
+                            - generic [ref=f2e35]: 1h
+                        - button "Chart interval" [ref=f2e36]:
+                          - img [ref=f2e39]:
+                            - img [ref=f2e40]
+                      - generic [ref=f2e45]:
+                        - radiogroup [ref=f2e46]:
+                          - radio "Bars" [ref=f2e47]:
+                            - img [ref=f2e48]:
+                              - img [ref=f2e49]
+                          - radio "Candles" [checked] [ref=f2e51]:
+                            - img [ref=f2e52]:
+                              - img [ref=f2e53]
+                          - radio "Area" [ref=f2e58]:
+                            - img [ref=f2e59]:
+                              - img [ref=f2e60]
+                        - button "Bar's style" [ref=f2e62]:
+                          - img [ref=f2e65]:
+                            - img [ref=f2e66]
+                      - button "Indicators, metrics, and strategies" [ref=f2e72]:
+                        - img [ref=f2e73]:
+                          - img [ref=f2e74]
+                        - generic [ref=f2e77]: Indicators
+                  - 'region "Chart #1" [ref=f2e82]':
+                    - generic [ref=f2e86]:
+                      - generic:
+                        - generic:
+                          - toolbar:
+                            - generic:
+                              - generic [ref=f2e87]:
+                                - generic "Change symbol" [ref=f2e88]:
+                                  - generic [ref=f2e89]:
+                                    - img [ref=f2e91]
+                                    - generic [ref=f2e92]: B
+                                  - button "Change symbol" [ref=f2e93]: BINANCE:BTCUSDT
+                                - generic "Change interval" [ref=f2e94]:
+                                  - text: ·
+                                  - button "Change interval" [ref=f2e95]: 1h
+                              - generic:
+                                - generic:
+                                  - button "More":
+                                    - generic:
+                                      - img
+                              - button "Market open" [ref=f2e97]:
+                                - img [ref=f2e98]:
+                                  - img [ref=f2e99]
+                            - generic [ref=f2e102]:
+                              - generic [ref=f2e103]:
+                                - generic [ref=f2e104]: O
+                                - generic [ref=f2e105]: ∅
+                              - generic [ref=f2e106]:
+                                - generic [ref=f2e107]: H
+                                - generic [ref=f2e108]: ∅
+                              - generic [ref=f2e109]:
+                                - generic [ref=f2e110]: L
+                                - generic [ref=f2e111]: ∅
+                              - generic [ref=f2e112]:
+                                - generic [ref=f2e113]: C
+                                - generic [ref=f2e114]: ∅
+                              - generic [ref=f2e116]: ∅ (∅%)
+                      - generic "Chart for BINANCE:BTCUSDT, 1 hour" [ref=f2e118]
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - generic [ref=e82]:
+                  - img [ref=e83]
+                  - text: Gold / USD
+                - paragraph [ref=e85]: Data by TradingView
+              - iframe [ref=e90]:
+                - generic [ref=f1e2]:
+                  - toolbar [ref=f1e6]:
+                    - generic [ref=f1e10]:
+                      - generic [ref=f1e11]:
+                        - button "Symbol Search" [ref=f1e12]:
+                          - img [ref=f1e13]:
+                            - img [ref=f1e14]
+                          - generic [ref=f1e16]: XAUUSD
+                        - button "Compare or Add Symbol" [ref=f1e17]:
+                          - img [ref=f1e18]:
+                            - img [ref=f1e19]
+                      - generic [ref=f1e25]:
+                        - radiogroup [ref=f1e26]:
+                          - radio "1 minute" [ref=f1e27]:
+                            - generic [ref=f1e29]: 1m
+                          - radio "30 minutes" [ref=f1e30]:
+                            - generic [ref=f1e32]: 30m
+                          - radio "1 hour" [checked] [ref=f1e33]:
+                            - generic [ref=f1e35]: 1h
+                        - button "Chart interval" [ref=f1e36]:
+                          - img [ref=f1e39]:
+                            - img [ref=f1e40]
+                      - generic [ref=f1e45]:
+                        - radiogroup [ref=f1e46]:
+                          - radio "Bars" [ref=f1e47]:
+                            - img [ref=f1e48]:
+                              - img [ref=f1e49]
+                          - radio "Candles" [checked] [ref=f1e51]:
+                            - img [ref=f1e52]:
+                              - img [ref=f1e53]
+                          - radio "Area" [ref=f1e58]:
+                            - img [ref=f1e59]:
+                              - img [ref=f1e60]
+                        - button "Bar's style" [ref=f1e62]:
+                          - img [ref=f1e65]:
+                            - img [ref=f1e66]
+                      - button "Indicators, metrics, and strategies" [ref=f1e72]:
+                        - img [ref=f1e73]:
+                          - img [ref=f1e74]
+                        - generic [ref=f1e77]: Indicators
+                  - 'region "Chart #1" [ref=f1e82]':
+                    - generic [ref=f1e86]:
+                      - generic:
+                        - generic:
+                          - toolbar:
+                            - generic:
+                              - generic [ref=f1e87]:
+                                - generic "Change symbol" [ref=f1e88]:
+                                  - generic [ref=f1e89]:
+                                    - img [ref=f1e91]
+                                    - generic [ref=f1e92]: X
+                                  - button "Change symbol" [ref=f1e93]: FOREXCOM:XAUUSD
+                                - generic "Change interval" [ref=f1e94]:
+                                  - text: ·
+                                  - button "Change interval" [ref=f1e95]: 1h
+                              - generic:
+                                - generic:
+                                  - button "More":
+                                    - generic:
+                                      - img
+                              - button "Market open · One update every 5 seconds" [ref=f1e97]:
+                                - img [ref=f1e98]:
+                                  - img [ref=f1e99]
+                                - img [ref=f1e101]:
+                                  - img [ref=f1e102]
+                            - generic [ref=f1e105]:
+                              - generic [ref=f1e106]:
+                                - generic [ref=f1e107]: O
+                                - generic [ref=f1e108]: ∅
+                              - generic [ref=f1e109]:
+                                - generic [ref=f1e110]: H
+                                - generic [ref=f1e111]: ∅
+                              - generic [ref=f1e112]:
+                                - generic [ref=f1e113]: L
+                                - generic [ref=f1e114]: ∅
+                              - generic [ref=f1e115]:
+                                - generic [ref=f1e116]: C
+                                - generic [ref=f1e117]: ∅
+                              - generic [ref=f1e119]: ∅ (∅%)
+                      - generic "Chart for FOREXCOM:XAUUSD, 1 hour" [ref=f1e121]
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - generic [ref=e93]:
+                  - img [ref=e94]
+                  - text: IHSG (Indonesia Composite Index)
+                - paragraph [ref=e96]: Data by TradingView
+              - iframe [ref=e101]:
+                - generic [ref=f3e2]:
+                  - toolbar [ref=f3e6]:
+                    - generic [ref=f3e10]:
+                      - generic [ref=f3e11]:
+                        - button "Symbol Search" [ref=f3e12]:
+                          - img [ref=f3e13]:
+                            - img [ref=f3e14]
+                          - generic [ref=f3e16]: COMPOSITE
+                        - button "Compare or Add Symbol" [ref=f3e17]:
+                          - img [ref=f3e18]:
+                            - img [ref=f3e19]
+                      - generic [ref=f3e25]:
+                        - radiogroup [ref=f3e26]:
+                          - radio "1 minute" [disabled] [ref=f3e27]:
+                            - generic [ref=f3e29]: 1m
+                          - radio "30 minutes" [disabled] [ref=f3e30]:
+                            - generic [ref=f3e32]: 30m
+                          - radio "1 hour" [disabled] [ref=f3e33]:
+                            - generic [ref=f3e35]: 1h
+                          - radio "1 day" [checked] [ref=f3e36]:
+                            - generic [ref=f3e38]: D
+                        - button "Chart interval" [ref=f3e39]:
+                          - img [ref=f3e42]:
+                            - img [ref=f3e43]
+                      - generic [ref=f3e48]:
+                        - radiogroup [ref=f3e49]:
+                          - radio "Bars" [ref=f3e50]:
+                            - img [ref=f3e51]:
+                              - img [ref=f3e52]
+                          - radio "Candles" [checked] [ref=f3e54]:
+                            - img [ref=f3e55]:
+                              - img [ref=f3e56]
+                          - radio "Area" [ref=f3e61]:
+                            - img [ref=f3e62]:
+                              - img [ref=f3e63]
+                        - button "Bar's style" [ref=f3e65]:
+                          - img [ref=f3e68]:
+                            - img [ref=f3e69]
+                      - button "Indicators, metrics, and strategies" [ref=f3e75]:
+                        - img [ref=f3e76]:
+                          - img [ref=f3e77]
+                        - generic [ref=f3e80]: Indicators
+                  - 'region "Chart #1" [ref=f3e85]':
+                    - generic [ref=f3e89]:
+                      - generic:
+                        - generic:
+                          - toolbar:
+                            - generic:
+                              - generic [ref=f3e90]:
+                                - generic "Change symbol" [ref=f3e91]:
+                                  - generic [ref=f3e92]:
+                                    - img [ref=f3e94]
+                                    - generic [ref=f3e95]: C
+                                  - button "Change symbol" [ref=f3e96]: IDX:COMPOSITE
+                                - generic "Change interval" [ref=f3e97]:
+                                  - text: ·
+                                  - button "Change interval" [ref=f3e98]: 1D
+                              - generic:
+                                - generic:
+                                  - button "More":
+                                    - generic:
+                                      - img
+                              - button "Market open · End of day data" [ref=f3e100]:
+                                - img [ref=f3e101]:
+                                  - img [ref=f3e102]
+                                - img [ref=f3e104]:
+                                  - img [ref=f3e105]
+                            - generic [ref=f3e108]:
+                              - generic [ref=f3e109]:
+                                - generic [ref=f3e110]: O
+                                - generic [ref=f3e111]: ∅
+                              - generic [ref=f3e112]:
+                                - generic [ref=f3e113]: H
+                                - generic [ref=f3e114]: ∅
+                              - generic [ref=f3e115]:
+                                - generic [ref=f3e116]: L
+                                - generic [ref=f3e117]: ∅
+                              - generic [ref=f3e118]:
+                                - generic [ref=f3e119]: C
+                                - generic [ref=f3e120]: ∅
+                              - generic [ref=f3e122]: ∅ (∅%)
+                      - generic "Chart for IDX_EOD:COMPOSITE, 1 day" [ref=f3e124]
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]:
+                  - img [ref=e105]
+                  - text: S&P 500 Index
+                - paragraph [ref=e107]: Data by TradingView
+              - iframe [ref=e112]:
+                - generic [ref=f4e2]:
+                  - toolbar [ref=f4e6]:
+                    - generic [ref=f4e10]:
+                      - generic [ref=f4e11]:
+                        - button "Symbol Search" [ref=f4e12]:
+                          - img [ref=f4e13]:
+                            - img [ref=f4e14]
+                          - generic [ref=f4e16]: SP500
+                        - button "Compare or Add Symbol" [ref=f4e17]:
+                          - img [ref=f4e18]:
+                            - img [ref=f4e19]
+                      - generic [ref=f4e25]:
+                        - radiogroup [ref=f4e26]:
+                          - radio "1 minute" [disabled] [ref=f4e27]:
+                            - generic [ref=f4e29]: 1m
+                          - radio "30 minutes" [disabled] [ref=f4e30]:
+                            - generic [ref=f4e32]: 30m
+                          - radio "1 hour" [disabled] [ref=f4e33]:
+                            - generic [ref=f4e35]: 1h
+                          - radio "1 day" [checked] [ref=f4e36]:
+                            - generic [ref=f4e38]: D
+                        - button "Chart interval" [ref=f4e39]:
+                          - img [ref=f4e42]:
+                            - img [ref=f4e43]
+                      - generic [ref=f4e48]:
+                        - radiogroup [ref=f4e49]:
+                          - radio "Bars" [disabled] [ref=f4e50]:
+                            - img [ref=f4e51]:
+                              - img [ref=f4e52]
+                          - radio "Candles" [disabled] [ref=f4e54]:
+                            - img [ref=f4e55]:
+                              - img [ref=f4e56]
+                          - radio "Area" [ref=f4e61]:
+                            - img [ref=f4e62]:
+                              - img [ref=f4e63]
+                          - radio "Line with markers" [checked] [ref=f4e65]:
+                            - img [ref=f4e66]:
+                              - img [ref=f4e67]
+                        - button "Bar's style" [ref=f4e70]:
+                          - img [ref=f4e73]:
+                            - img [ref=f4e74]
+                      - button "Indicators, metrics, and strategies" [ref=f4e80]:
+                        - img [ref=f4e81]:
+                          - img [ref=f4e82]
+                        - generic [ref=f4e85]: Indicators
+                  - 'region "Chart #1" [ref=f4e90]':
+                    - generic [ref=f4e94]:
+                      - generic:
+                        - generic:
+                          - toolbar:
+                            - generic:
+                              - generic [ref=f4e95]:
+                                - generic "Change symbol" [ref=f4e96]:
+                                  - generic [ref=f4e97]:
+                                    - img [ref=f4e99]
+                                    - generic [ref=f4e100]: S
+                                  - button "Change symbol" [ref=f4e101]: FRED:SP500
+                                - generic "Change interval" [ref=f4e102]:
+                                  - text: ·
+                                  - button "Change interval" [ref=f4e103]: 1D
+                              - generic:
+                                - generic:
+                                  - button "More":
+                                    - generic:
+                                      - img
+                            - generic [ref=f4e105]:
+                              - generic [ref=f4e106]:
+                                - generic [ref=f4e107]: O
+                                - generic [ref=f4e108]: ∅
+                              - generic [ref=f4e109]:
+                                - generic [ref=f4e110]: H
+                                - generic [ref=f4e111]: ∅
+                              - generic [ref=f4e112]:
+                                - generic [ref=f4e113]: L
+                                - generic [ref=f4e114]: ∅
+                              - generic [ref=f4e115]:
+                                - generic [ref=f4e116]: C
+                                - generic [ref=f4e117]: ∅
+                              - generic [ref=f4e119]: ∅ (∅%)
+                      - generic "Chart for FRED:SP500, 1 day" [ref=f4e121]
+          - complementary [ref=e113]:
+            - generic [ref=e114]:
+              - generic [ref=e116]:
+                - img [ref=e117]
+                - text: Fear & Greed Index
+              - generic [ref=e120]:
+                - generic [ref=e121]:
+                  - generic [ref=e122]: "18"
+                  - generic [ref=e123]: / 100
+                - paragraph [ref=e124]: Extreme Fear
+                - generic [ref=e127]:
+                  - generic [ref=e128]: Extreme Fear
+                  - generic [ref=e129]: Extreme Greed
+                - paragraph [ref=e130]: "Source: Alternative.me"
+            - generic [ref=e131]:
+              - generic [ref=e133]:
+                - img [ref=e134]
+                - text: Live Prices
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - generic [ref=e139]: BNB
+                    - generic [ref=e140]: $643.1
+                  - generic [ref=e141]: "-0.21%"
+                - generic [ref=e142]:
+                  - generic [ref=e143]:
+                    - generic [ref=e144]: BTC
+                    - generic [ref=e145]: $69,343
+                  - generic [ref=e146]: "-1.16%"
+                - generic [ref=e147]:
+                  - generic [ref=e148]:
+                    - generic [ref=e149]: ETH
+                    - generic [ref=e150]: $2,022.84
+                  - generic [ref=e151]: "-0.80%"
+                - generic [ref=e152]:
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: SOL
+                    - generic [ref=e155]: $85.08
+                  - generic [ref=e156]: "-1.90%"
+                - paragraph [ref=e157]: "Source: CoinGecko (live)"
+            - generic [ref=e158]:
+              - generic [ref=e160]:
+                - img [ref=e161]
+                - text: Global Market
+              - generic [ref=e164]:
+                - generic [ref=e165]:
+                  - paragraph [ref=e166]: Total Market Cap
+                  - generic [ref=e167]:
+                    - generic [ref=e168]: $2.44T
+                    - generic [ref=e169]: "-0.78%"
+                - generic [ref=e170]:
+                  - paragraph [ref=e171]: 24h Volume
+                  - text: $105.1B
+                - generic [ref=e172]:
+                  - paragraph [ref=e173]: BTC Dominance
+                  - generic [ref=e174]: 56.8%
+                - paragraph [ref=e175]: "Source: CoinGecko"
+            - generic [ref=e176]:
+              - generic [ref=e178]:
+                - img [ref=e179]
+                - text: Trending
+              - generic [ref=e181]:
+                - generic [ref=e182]:
+                  - generic [ref=e183]:
+                    - img "Across Protocol" [ref=e184]
+                    - generic [ref=e185]: ACX
+                  - generic [ref=e186]:
+                    - img [ref=e187]
+                    - text: +79.7%
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - img "Bitcoin" [ref=e192]
+                    - generic [ref=e193]: BTC
+                  - generic [ref=e194]:
+                    - img [ref=e195]
+                    - text: "-1.2%"
+                - generic [ref=e198]:
+                  - generic [ref=e199]:
+                    - img "Derive" [ref=e200]
+                    - generic [ref=e201]: DRV
+                  - generic [ref=e202]:
+                    - img [ref=e203]
+                    - text: +29.1%
+                - generic [ref=e206]:
+                  - generic [ref=e207]:
+                    - img "Avantis" [ref=e208]
+                    - generic [ref=e209]: AVNT
+                  - generic [ref=e210]:
+                    - img [ref=e211]
+                    - text: +27.5%
+                - generic [ref=e214]:
+                  - generic [ref=e215]:
+                    - img "Hyperliquid" [ref=e216]
+                    - generic [ref=e217]: HYPE
+                  - generic [ref=e218]:
+                    - img [ref=e219]
+                    - text: +4.2%
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - img "Render" [ref=e224]
+                    - generic [ref=e225]: RENDER
+                  - generic [ref=e226]:
+                    - img [ref=e227]
+                    - text: +2.2%
+                - generic [ref=e230]:
+                  - generic [ref=e231]:
+                    - img "Bittensor" [ref=e232]
+                    - generic [ref=e233]: TAO
+                  - generic [ref=e234]:
+                    - img [ref=e235]
+                    - text: +1.8%
+                - paragraph [ref=e238]: "Source: CoinGecko Trending"
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - img [ref=e241]
+            - heading "What Is Market Sentiment Analysis?" [level=2] [ref=e243]
+          - paragraph [ref=e246]: Market sentiment analysis is the process of evaluating the overall mood or attitude of investors toward a particular asset, market, or the economy as a whole. It goes beyond fundamental data like revenue and earnings to capture the emotional and psychological factors that drive market movements. Our AI analyzes news articles, financial reports, social media trends, and expert commentary to determine whether the prevailing sentiment is positive (bullish), negative (bearish), or neutral. Understanding market sentiment helps investors anticipate potential price movements and make more informed decisions about when to buy, sell, or hold their investments.
+          - generic [ref=e247]:
+            - generic [ref=e249]: How to Interpret AI Analysis Results
+            - paragraph [ref=e251]: The sentiment score ranges from -100 (extremely bearish) to +100 (extremely bullish). Scores above +30 indicate generally positive market sentiment, while scores below -30 suggest negative sentiment. The AI summary provides context for the score, highlighting key factors driving the sentiment. The recommendation section suggests potential actions, but remember that these are AI-generated suggestions based on available data — not personalized financial advice. For best results, combine the AI analysis with your own research, consider multiple timeframes, and never make investment decisions based on a single data point.
+          - generic [ref=e252]:
+            - generic [ref=e254]: Understanding the Fear & Greed Index
+            - paragraph [ref=e256]: The Fear & Greed Index measures market sentiment on a scale of 0 (Extreme Fear) to 100 (Extreme Greed). It is calculated from multiple market indicators including volatility, trading volume, social media sentiment, and market momentum. Historically, periods of extreme fear have often coincided with market bottoms and buying opportunities, while periods of extreme greed have preceded corrections. Warren Buffett's famous advice — be greedy when others are fearful — is essentially the principle behind using this index. However, markets can remain in extreme territory longer than expected, so this index is best used as one input among many in your investment analysis.
+    - contentinfo [ref=e257]:
+      - generic [ref=e258]:
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - link "IkyInsight" [ref=e261] [cursor=pointer]:
+              - /url: /en
+              - img [ref=e262]
+              - generic [ref=e265]: IkyInsight
+            - paragraph [ref=e266]: Smart financial platform with AI-powered analysis and real-time market data.
+          - generic [ref=e267]:
+            - heading "Navigation" [level=3] [ref=e268]
+            - list [ref=e269]:
+              - listitem [ref=e270]:
+                - link "Home" [ref=e271] [cursor=pointer]:
+                  - /url: /en
+              - listitem [ref=e272]:
+                - link "AI Analyst" [ref=e273] [cursor=pointer]:
+                  - /url: /en/ai-analyst
+              - listitem [ref=e274]:
+                - link "Financial Tools" [ref=e275] [cursor=pointer]:
+                  - /url: /en/tools
+              - listitem [ref=e276]:
+                - link "Market Scanner" [ref=e277] [cursor=pointer]:
+                  - /url: /en/market-scanner
+              - listitem [ref=e278]:
+                - link "Articles" [ref=e279] [cursor=pointer]:
+                  - /url: /en/articles
+              - listitem [ref=e280]:
+                - link "Directory" [ref=e281] [cursor=pointer]:
+                  - /url: /en/directory
+          - generic [ref=e282]:
+            - heading "Legal" [level=3] [ref=e283]
+            - list [ref=e284]:
+              - listitem [ref=e285]:
+                - link "Privacy Policy" [ref=e286] [cursor=pointer]:
+                  - /url: /en/privacy-policy
+              - listitem [ref=e287]:
+                - link "Disclaimer" [ref=e288] [cursor=pointer]:
+                  - /url: /en/disclaimer
+              - listitem [ref=e289]:
+                - link "About Us" [ref=e290] [cursor=pointer]:
+                  - /url: /en/about
+              - listitem [ref=e291]:
+                - link "Contact" [ref=e292] [cursor=pointer]:
+                  - /url: /en/contact
+          - generic [ref=e293]:
+            - heading "Follow Us" [level=3] [ref=e294]
+            - list [ref=e295]:
+              - listitem [ref=e296]:
+                - link "TikTok" [ref=e297] [cursor=pointer]:
+                  - /url: https://tiktok.com/@IkyInsight
+              - listitem [ref=e298]:
+                - link "YouTube" [ref=e299] [cursor=pointer]:
+                  - /url: https://youtube.com/@IkyInsight
+              - listitem [ref=e300]:
+                - link "Instagram" [ref=e301] [cursor=pointer]:
+                  - /url: https://instagram.com/IkyInsight
+        - paragraph [ref=e303]: © 2026 IkyInsight Finance Hub. All rights reserved.
+  - alert [ref=e304]
+```

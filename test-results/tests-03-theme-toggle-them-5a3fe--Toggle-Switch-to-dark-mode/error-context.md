@@ -1,0 +1,248 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "IkyInsight" [ref=e7] [cursor=pointer]:
+            - /url: /en
+            - img [ref=e8]
+            - generic [ref=e11]: IkyInsight
+          - navigation "Main navigation" [ref=e12]:
+            - link "Home" [ref=e13] [cursor=pointer]:
+              - /url: /en
+            - link "AI Analyst" [ref=e14] [cursor=pointer]:
+              - /url: /en/ai-analyst
+            - link "Financial Tools" [ref=e15] [cursor=pointer]:
+              - /url: /en/tools
+            - link "Market Scanner" [ref=e16] [cursor=pointer]:
+              - /url: /en/market-scanner
+            - link "Articles" [ref=e17] [cursor=pointer]:
+              - /url: /en/articles
+            - link "Directory" [ref=e18] [cursor=pointer]:
+              - /url: /en/directory
+        - generic [ref=e19]:
+          - button "Switch to Indonesian" [ref=e20]:
+            - img
+            - generic [ref=e21]: ID
+          - button "Toggle Theme" [active] [ref=e22]:
+            - img
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - img [ref=e30]
+            - generic [ref=e33]: IkyInsight Finance Hub
+          - heading "Smart Financial Insights" [level=1] [ref=e34]
+          - paragraph [ref=e35]: AI-powered market analysis for better investment decisions
+          - generic [ref=e36]:
+            - link "Start Analysis" [ref=e37] [cursor=pointer]:
+              - /url: /en/ai-analyst
+              - img
+              - text: Start Analysis
+            - link "Financial Tools" [ref=e38] [cursor=pointer]:
+              - /url: /en/tools
+              - img
+              - text: Financial Tools
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - heading "Latest Market Data" [level=2] [ref=e42]
+              - paragraph [ref=e43]: Monitor real-time asset prices and market sentiment
+            - generic [ref=e44]:
+              - img [ref=e45]
+              - generic [ref=e47]: "Market Health:"
+              - generic [ref=e48]:
+                - img
+                - text: Neutral
+          - generic [ref=e50]:
+            - tablist [ref=e51]:
+              - tab "Crypto" [selected] [ref=e52]
+              - tab "Commodities" [ref=e53]
+              - tab "Indonesian Stocks" [ref=e54]
+              - tab "US Stocks" [ref=e55]
+            - tabpanel "Crypto" [ref=e56]:
+              - generic [ref=e57]:
+                - generic [ref=e59]:
+                  - generic [ref=e61]:
+                    - generic [ref=e62]:
+                      - generic [ref=e63]: BNB
+                      - generic [ref=e64]:
+                        - img
+                        - text: "-0.24%"
+                    - paragraph [ref=e65]: BNB
+                  - generic [ref=e66]:
+                    - paragraph [ref=e67]: $642.96
+                    - paragraph [ref=e68]: "MCap: $87.66B"
+                - generic [ref=e70]:
+                  - generic [ref=e72]:
+                    - generic [ref=e73]:
+                      - generic [ref=e74]: BTC
+                      - generic [ref=e75]:
+                        - img
+                        - text: "-1.14%"
+                    - paragraph [ref=e76]: Bitcoin
+                  - generic [ref=e77]:
+                    - paragraph [ref=e78]: $69,354.00
+                    - paragraph [ref=e79]: "MCap: $1.39T"
+                - generic [ref=e81]:
+                  - generic [ref=e83]:
+                    - generic [ref=e84]:
+                      - generic [ref=e85]: ETH
+                      - generic [ref=e86]:
+                        - img
+                        - text: "-0.81%"
+                    - paragraph [ref=e87]: Ethereum
+                  - generic [ref=e88]:
+                    - paragraph [ref=e89]: $2,022.66
+                    - paragraph [ref=e90]: "MCap: $244.16B"
+                - generic [ref=e92]:
+                  - generic [ref=e94]:
+                    - generic [ref=e95]:
+                      - generic [ref=e96]: SOL
+                      - generic [ref=e97]:
+                        - img
+                        - text: "-1.91%"
+                    - paragraph [ref=e98]: Solana
+                  - generic [ref=e99]:
+                    - paragraph [ref=e100]: $85.08
+                    - paragraph [ref=e101]: "MCap: $48.58B"
+        - generic [ref=e102]:
+          - heading "Featured Tools" [level=2] [ref=e103]
+          - generic [ref=e104]:
+            - generic [ref=e106]:
+              - img [ref=e108]
+              - heading "AI Analyst" [level=3] [ref=e111]
+              - paragraph [ref=e112]: Monitor real-time asset prices and market sentiment
+              - link "Smart Financial Insights" [ref=e113] [cursor=pointer]:
+                - /url: /en/ai-analyst
+                - text: Smart Financial Insights
+                - img
+            - generic [ref=e114]:
+              - generic [ref=e115]: NEW
+              - generic [ref=e116]:
+                - img [ref=e118]
+                - heading "Market Scanner" [level=3] [ref=e121]
+                - paragraph [ref=e122]: Find undervalued stocks & crypto automatically
+                - link "Market Scanner" [ref=e123] [cursor=pointer]:
+                  - /url: /en/market-scanner
+                  - text: Market Scanner
+                  - img
+            - generic [ref=e125]:
+              - img [ref=e127]
+              - heading "Financial Tools" [level=3] [ref=e129]
+              - paragraph [ref=e130]: Monitor real-time asset prices and market sentiment
+              - link "Financial Tools" [ref=e131] [cursor=pointer]:
+                - /url: /en/tools
+                - text: Financial Tools
+                - img
+            - generic [ref=e133]:
+              - img [ref=e135]
+              - heading "Directory" [level=3] [ref=e137]
+              - paragraph [ref=e138]: Monitor real-time asset prices and market sentiment
+              - link "Directory" [ref=e139] [cursor=pointer]:
+                - /url: /en/directory
+                - text: Directory
+                - img
+        - generic [ref=e140]:
+          - heading "How IkyInsight Works" [level=2] [ref=e141]
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]: "01"
+              - generic [ref=e145]:
+                - img [ref=e147]
+                - heading "Real-Time Market Data" [level=3] [ref=e149]
+                - paragraph [ref=e150]: We aggregate live prices from trusted sources including CoinGecko, TradingView, and major exchanges to give you accurate, up-to-the-minute market information across crypto, stocks, gold, and commodities.
+            - generic [ref=e151]:
+              - generic [ref=e152]: "02"
+              - generic [ref=e153]:
+                - img [ref=e155]
+                - heading "AI-Powered Analysis" [level=3] [ref=e158]
+                - paragraph [ref=e159]: Our AI Market Analyst uses Google Gemini to process financial news and market data, delivering sentiment analysis, trend identification, and actionable insights that would take hours to research manually.
+            - generic [ref=e160]:
+              - generic [ref=e161]: "03"
+              - generic [ref=e162]:
+                - img [ref=e164]
+                - heading "Practical Financial Tools" [level=3] [ref=e166]
+                - paragraph [ref=e167]: Seven specialized calculators help you plan investments, evaluate stock valuations, and calculate crypto profits. Each tool includes educational guides to help you understand the underlying financial concepts.
+        - generic [ref=e170]:
+          - heading "Why Choose IkyInsight?" [level=2] [ref=e171]
+          - paragraph [ref=e172]: IkyInsight combines the power of artificial intelligence with real-time financial data to democratize investment analysis. Traditional financial analysis tools cost hundreds of dollars per month and require specialized knowledge to use. We believe retail investors deserve the same quality of analysis available to professionals — for free. Our platform is designed for both beginners learning about financial markets and experienced investors seeking efficient data-driven tools.
+        - generic [ref=e174]:
+          - img [ref=e177]
+          - generic [ref=e179]:
+            - heading "Financial Education Hub" [level=2] [ref=e180]
+            - paragraph [ref=e181]: Beyond tools and data, IkyInsight is committed to financial literacy. Every calculator includes a comprehensive guide explaining the concept, formula, and real-world application. Our articles provide in-depth analysis of market events and investment strategies. Whether you are learning about compound interest for the first time or analyzing MVRV ratios for crypto valuation, we provide the educational context to help you make informed decisions.
+            - generic [ref=e182]:
+              - link "Financial Tools" [ref=e183] [cursor=pointer]:
+                - /url: /en/tools
+                - text: Financial Tools
+                - img
+              - link "Articles" [ref=e184] [cursor=pointer]:
+                - /url: /en/articles
+                - text: Articles
+                - img
+    - contentinfo [ref=e185]:
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - generic [ref=e188]:
+            - link "IkyInsight" [ref=e189] [cursor=pointer]:
+              - /url: /en
+              - img [ref=e190]
+              - generic [ref=e193]: IkyInsight
+            - paragraph [ref=e194]: Smart financial platform with AI-powered analysis and real-time market data.
+          - generic [ref=e195]:
+            - heading "Navigation" [level=3] [ref=e196]
+            - list [ref=e197]:
+              - listitem [ref=e198]:
+                - link "Home" [ref=e199] [cursor=pointer]:
+                  - /url: /en
+              - listitem [ref=e200]:
+                - link "AI Analyst" [ref=e201] [cursor=pointer]:
+                  - /url: /en/ai-analyst
+              - listitem [ref=e202]:
+                - link "Financial Tools" [ref=e203] [cursor=pointer]:
+                  - /url: /en/tools
+              - listitem [ref=e204]:
+                - link "Market Scanner" [ref=e205] [cursor=pointer]:
+                  - /url: /en/market-scanner
+              - listitem [ref=e206]:
+                - link "Articles" [ref=e207] [cursor=pointer]:
+                  - /url: /en/articles
+              - listitem [ref=e208]:
+                - link "Directory" [ref=e209] [cursor=pointer]:
+                  - /url: /en/directory
+          - generic [ref=e210]:
+            - heading "Legal" [level=3] [ref=e211]
+            - list [ref=e212]:
+              - listitem [ref=e213]:
+                - link "Privacy Policy" [ref=e214] [cursor=pointer]:
+                  - /url: /en/privacy-policy
+              - listitem [ref=e215]:
+                - link "Disclaimer" [ref=e216] [cursor=pointer]:
+                  - /url: /en/disclaimer
+              - listitem [ref=e217]:
+                - link "About Us" [ref=e218] [cursor=pointer]:
+                  - /url: /en/about
+              - listitem [ref=e219]:
+                - link "Contact" [ref=e220] [cursor=pointer]:
+                  - /url: /en/contact
+          - generic [ref=e221]:
+            - heading "Follow Us" [level=3] [ref=e222]
+            - list [ref=e223]:
+              - listitem [ref=e224]:
+                - link "TikTok" [ref=e225] [cursor=pointer]:
+                  - /url: https://tiktok.com/@IkyInsight
+              - listitem [ref=e226]:
+                - link "YouTube" [ref=e227] [cursor=pointer]:
+                  - /url: https://youtube.com/@IkyInsight
+              - listitem [ref=e228]:
+                - link "Instagram" [ref=e229] [cursor=pointer]:
+                  - /url: https://instagram.com/IkyInsight
+        - paragraph [ref=e231]: © 2026 IkyInsight Finance Hub. All rights reserved.
+  - alert [ref=e232]
+```
